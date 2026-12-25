@@ -1,0 +1,38 @@
+{
+  "name": "neurodivergent-extension",
+  "version": "1.0.0",
+  "description": "Free, open-source, 100% local cross-browser extension to adapt any website or dashboard for neurodivergent comfort, focus, and accessibility.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "build:edge": "wxt build -b edge",
+    "build:all": "npm run build && npm run build:firefox && npm run build:edge",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "zip:edge": "wxt zip -b edge",
+    "zip:all": "npm run zip && npm run zip:firefox && npm run zip:edge",
+    "icons": "node scripts/generate-icons.mjs",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@types/chrome": "^0.0.308",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@wxt-dev/module-react": "^1.1.3",
+    "tailwindcss": "^4.0.14",
+    "typescript": "^5.7.3",
+    "wxt": "^0.19.29"
+  }
+}
